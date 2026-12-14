@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UK/Saudi Business Opportunity Indication of Interest Form">
+  <title>UK/Saudi Business Opportunity | Interest Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="brand">UK <span>•</span> SAUDI</div>
+    <p>BUSINESS OPPORTUNITY</p>
+  </header>
+
+  <main class="container">
+
+    <section class="intro">
+      <span class="eyebrow">EXPRESSION OF INTEREST</span>
+      <h1>UK/Saudi Business Opportunity Indication of Interest Form</h1>
+      <p>
+        Thank you for your interest in this business opportunity.
+        Kindly complete the form below to indicate your interest
+        and preferred investment arrangements.
+      </p>
+    </section>
+
+    <form id="investmentForm">
+
+      <!-- SECTION 1 -->
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <div>
+            <h2>Personal Information</h2>
+            <p>Please provide your contact details.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="fullName">1. Full Name</label>
+          <input type="text" id="fullName" name="Full Name"
+            placeholder="Enter your full name" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">2. Phone Number (WhatsApp)</label>
+          <input type="tel" id="phone" name="Phone Number"
+            placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="field">
+          <label for="occupation">3. Occupation</label>
+          <input type="text" id="occupation" name="Occupation"
+            placeholder="Enter your occupation" required>
+        </div>
+
+        <div class="field">
+          <label for="address">4. Address</label>
+          <textarea id="address" name="Address" rows="3"
+            placeholder="Enter your residential or business address"
+            required></textarea>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <div>
+            <h2>Share Purchase Interest</h2>
+            <p>Indicate your preferred share investment.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="units">5. How many units of shares do you intend to purchase?</label>
+          <input type="number" id="units" name="Number of Share Units"
+            min="1" placeholder="Enter number of units" required>
+        </div>
+
+        <div class="field">
+          <label>6. Select your preferred investment package</label>
+
+          <div class="option-list">
+            <label class="option">
+              <input type="radio" name="Investment Package" value="A - 1% - ₦15,000,000" required>
+              <span><strong>A</strong> — 1% <b>₦15,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="B - 2% - ₦30,000,000">
+              <span><strong>B</strong> — 2% <b>₦30,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="C - 3% - ₦45,000,000">
+              <span><strong>C</strong> — 3% <b>₦45,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="D - 4% - ₦60,000,000">
+              <span><strong>D</strong> — 4% <b>₦60,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="E - 5% - ₦75,000,000">
+              <span><strong>E</strong> — 5% <b>₦75,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="F - 6% - ₦90,000,000">
+              <span><strong>F</strong> — 6% <b>₦90,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="G - 7% - ₦105,000,000">
+              <span><strong>G</strong> — 7% <b>₦105,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="H - 8% - ₦120,000,000">
+              <span><strong>H</strong> — 8% <b>₦120,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="I - 9% - ₦135,000,000">
+              <span><strong>I</strong> — 9% <b>₦135,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="J - 10% - ₦150,000,000">
+              <span><strong>J</strong> — 10% <b>₦150,000,000</b></span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Investment Package" value="Other">
+              <span><strong>Other</strong> — Specify amount</span>
+            </label>
+          </div>
+
+          <div class="field conditional-field" id="otherAmountField" hidden>
+            <label for="otherAmount">Please specify your preferred amount</label>
+            <input type="text" id="otherAmount" name="Other Investment Amount"
+              placeholder="Enter amount">
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <div>
+            <h2>Payment Plan</h2>
+            <p>Choose your preferred payment arrangement.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>7. Please indicate your payment plan</label>
+
+          <div class="option-list">
+            <label class="option">
+              <input type="radio" name="Payment Plan"
+                value="A - Immediate and complete payment" required>
+              <span><strong>A.</strong> Immediate and complete payment.</span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Payment Plan"
+                value="B - 50% immediately and 50% before the end of December 2026">
+              <span><strong>B.</strong> 50% payment immediately and another 50% before the end of December 2026.</span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Payment Plan"
+                value="C - 50% immediately and 50% before the end of January 2027">
+              <span><strong>C.</strong> 50% payment immediately and another 50% before the end of January 2027.</span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Payment Plan" value="D - Other">
+              <span><strong>D.</strong> Other.</span>
+            </label>
+          </div>
+
+          <div class="field conditional-field" id="otherPaymentField" hidden>
+            <label for="otherPayment">Please describe your preferred payment plan</label>
+            <textarea id="otherPayment" name="Other Payment Plan"
+              rows="3" placeholder="Describe your payment arrangement"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section class="form-section">
+        <div class="section-heading">
+          <span class="section-number">04</span>
+          <div>
+            <h2>Feedback</h2>
+            <p>We value your opinion and feedback.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>8. Are you satisfied with the business idea?</label>
+
+          <div class="option-list">
+            <label class="option">
+              <input type="radio" name="Business Idea Satisfaction" value="Yes" required>
+              <span>Yes</span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Business Idea Satisfaction" value="No">
+              <span>No</span>
+            </label>
+
+            <label class="option">
+              <input type="radio" name="Business Idea Satisfaction" value="Maybe">
+              <span>Maybe</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="remarks">9. Other remarks</label>
+          <textarea id="remarks" name="Other Remarks" rows="5"
+            placeholder="Share any additional comments or suggestions..."></textarea>
+        </div>
+      </section>
+
+      <div class="notice">
+        <strong>Important Notice</strong>
+        <p>
+          This form is an indication of interest only. Submission does not
+          constitute a binding share purchase agreement or guarantee of
+          investment returns. Any investment will be subject to separate
+          formal documentation and agreed terms.
+        </p>
+      </div>
+
+      <label class="consent">
+        <input type="checkbox" name="Acknowledgement"
+          value="I acknowledge" required>
+        <span>I confirm that the information provided is accurate to the best of my knowledge.</span>
+      </label>
+
+      <button type="submit" id="submitButton">
+        Submit Expression of Interest <span>→</span>
+      </button>
+
+      <p id="formMessage" role="status" aria-live="polite"></p>
+
+    </form>
+
+    <footer>
+      <p>UK/Saudi Business Opportunity</p>
+      <span>Thank you for your interest.</span>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
